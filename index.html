@@ -152,6 +152,13 @@
   .steps b{display:block; margin:6px 0 4px}
   .steps span{color:var(--muted); font-size:.93rem}
 
+  /* 방명록 (utterances) */
+  .guestbook-box{background:#0d1117; border:1px solid var(--line); border-radius:var(--radius);
+    padding:10px 18px 18px; min-height:220px; overflow:hidden}
+  .guestbook-box .utterances{max-width:100%}
+  .guestbook-loading{color:#8b949e; font-size:.92rem; font-weight:700; margin:18px 0 0}
+  .guestbook-box:has(.utterances) .guestbook-loading{display:none}
+
   footer{border-top:1px solid var(--line); padding:28px 0 40px; color:var(--muted); font-size:.92rem}
   footer .wrap{display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap}
   footer b{color:var(--ink)}
@@ -435,6 +442,23 @@
         <li><span class="n">2</span><b>플레이 버튼 누르기</b><span>버튼을 누르면 로블록스 게임 페이지로 이동합니다.</span></li>
         <li><span class="n">3</span><b>바로 시작</b><span>로블록스에 로그인한 뒤 초록 플레이 버튼을 누르면 게임이 시작됩니다.</span></li>
       </ol>
+    </div>
+  </section>
+
+  <section id="guestbook">
+    <div class="wrap">
+      <h2>방명록</h2>
+      <p class="section-lead">게임 해본 소감이나 다음 게임 아이디어를 남겨주세요. GitHub 계정으로 로그인한 뒤 한마디 남길 수 있습니다.</p>
+      <div class="guestbook-box">
+        <p class="guestbook-loading">방명록을 불러오는 중입니다…</p>
+        <script src="https://utteranc.es/client.js"
+                repo="LeeJae-Yeong/roblox-games"
+                issue-term="pathname"
+                theme="github-dark"
+                crossorigin="anonymous"
+                async>
+        </script>
+      </div>
     </div>
   </section>
 </main>
